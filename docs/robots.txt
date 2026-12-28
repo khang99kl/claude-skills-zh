@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khang99kl.github.io/claude-skills-zh/sitemap.xml
