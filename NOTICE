@@ -1,0 +1,9 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/laolaoshiren/claude-code-skills-zh (MIT License)
+- Changes: renamed project identifiers to claude-skills-zh, replaced author and website references
+  with this repository / landing page, rewrote README, replaced the docs landing page,
+  removed upstream website assets and personal publishing scripts.
+- Upstream LICENSE is retained.
